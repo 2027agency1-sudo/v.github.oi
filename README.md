@@ -1,3 +1,2 @@
 # v.github.oi
-salam
-salam
+class Main {  public static"Hello, World!");  }}]){    System.out.println("Hello, World!");  }}
